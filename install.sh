@@ -13,7 +13,7 @@ PANEL_DIR="/www/server/panel"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 # Check aaPanel is installed
-[ -f "$PANEL_DIR/class/public.py" ] || error "aaPanel not found. Install it first: bash <(curl -s https://www.aapanel.com/script/install_7.0_en.sh)"
+[ -f "$PANEL_DIR/class/public" ] || error "aaPanel not found. Install it first: bash <(curl -s https://www.aapanel.com/script/install_7.0_en.sh)"
 
 # Apply pro patches
 info "Applying pro patches..."
